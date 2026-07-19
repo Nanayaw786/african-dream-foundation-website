@@ -781,3 +781,42 @@ textarea:focus-visible {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+
+/* ============================================
+   PLACEHOLDER CONTENT STYLING
+   (Marks anything not yet confirmed by the client)
+   ============================================ */
+
+.placeholder-content {
+  background: repeating-linear-gradient(45deg, #FFF8E8, #FFF8E8 10px, #FFF3D6 10px, #FFF3D6 20px);
+  border: 2px dashed var(--color-gold);
+  border-radius: 8px;
+  padding: var(--space-md);
+  color: #8A7440;
+}
+
+.placeholder-content p { color: #8A7440; font-style: italic; margin: 0; }
+
+.placeholder-content.full-width { text-align: center; }
+
+.placeholder-tag {
+  display: inline-block;
+  background: var(--color-gold);
+  color: var(--color-forest);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.placeholder-card .placeholder-tag { margin: var(--space-md) var(--space-md) 0; }
+
+.placeholder-inline {
+  color: #8A7440;
+  font-style: italic;
+  font-weight: 500 !important;
+}

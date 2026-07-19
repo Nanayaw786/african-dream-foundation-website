@@ -67,8 +67,8 @@ function renderFooter() {
           '</div>' +
           '<div>' +
             '<h4>Contact</h4>' +
-            '<p>Accra, Ghana</p>' +
-            '<p>info@africandreamfoundation.org</p>' +
+            '<p class="placeholder-inline">[Add real address]</p>' +
+            '<p class="placeholder-inline">[Add real email address]</p>' +
             '<div class="social-links">' +
               '<a href="#" aria-label="Facebook">f</a>' +
               '<a href="#" aria-label="Instagram">ig</a>' +
@@ -78,7 +78,7 @@ function renderFooter() {
         '</div>' +
         '<div class="footer-bottom">' +
           '<p>&copy; ' + year + ' The African Dream Foundation. All rights reserved.</p>' +
-          '<p>Registered NGO — Ghana</p>' +
+          '<p class="placeholder-inline">[Confirm legal / registration status]</p>' +
         '</div>' +
       '</div>' +
     '</footer>';
