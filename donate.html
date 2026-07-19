@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate | The African Dream Foundation</title>
+<meta name="description" content="Support education, health, youth empowerment, and community development across Ghana. Donate securely via Paystack.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/donate.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Donate | The African Dream Foundation">
+<meta property="og:description" content="Support education, health, youth empowerment, and community development across Ghana. Donate securely via Paystack.">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/images/og-cover.jpg">
+<meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/donate.html">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div id="site-header"></div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow" style="color: var(--color-gold);">Donate</p>
+    <h1 style="color: var(--color-white);">Your Gift Goes To Work Immediately.</h1>
+  </div>
+</section>
+
+<!-- ============ DONATE SECTION ============ -->
+<section class="section">
+  <div class="container donate-layout">
+
+    <!-- Form -->
+    <div class="donate-form-wrap">
+      <h2>Make A Donation</h2>
+      <p class="donate-form-sub">Secure payment via card or Mobile Money, powered by Paystack.</p>
+
+      <form id="donateForm" class="donate-form">
+
+        <div class="form-group">
+          <label>Select Amount (GHS)</label>
+          <div class="amount-grid" id="amountGrid">
+            <button type="button" class="amount-btn" data-amount="50">GHS 50</button>
+            <button type="button" class="amount-btn" data-amount="100">GHS 100</button>
+            <button type="button" class="amount-btn" data-amount="250">GHS 250</button>
+            <button type="button" class="amount-btn" data-amount="500">GHS 500</button>
+          </div>
+          <input type="number" id="customAmount" placeholder="Or enter a custom amount" min="10" style="margin-top: 0.8rem;">
+        </div>
+
+        <div class="form-group">
+          <label for="donorName">Full Name</label>
+          <input type="text" id="donorName" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label for="donorEmail">Email Address</label>
+          <input type="email" id="donorEmail" required placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="donationNote">Message (optional)</label>
+          <textarea id="donationNote" placeholder="Dedicate this gift or leave a note"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary donate-submit" id="donateSubmitBtn">
+          Donate Now
+        </button>
+
+        <p class="donate-security-note">🔒 Payments are processed securely by Paystack. We never store your card details.</p>
+      </form>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="donate-sidebar">
+      <div class="card donate-info-card">
+        <h3>Where Your Money Goes</h3>
+        <ul class="allocation-list">
+          <li><span>Programs</span><strong>90%</strong></li>
+          <li><span>Operations</span><strong>7%</strong></li>
+          <li><span>Admin</span><strong>3%</strong></li>
+        </ul>
+      </div>
+      <div class="card donate-info-card">
+        <h3>What GHS 100 Can Do</h3>
+        <p>Covers a month of school supplies for one child, or contributes toward a household's clean water access.</p>
+      </div>
+      <div class="card donate-info-card">
+        <h3>Other Ways To Give</h3>
+        <p>Interested in corporate partnerships or in-kind donations? <a href="contact.html" style="color: var(--color-leaf); font-weight: 600;">Contact us</a>.</p>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="js/donate.js"></script>
+<script>
+  renderHeader('donate');
+  renderFooter();
+</script>
+</body>
+</html>

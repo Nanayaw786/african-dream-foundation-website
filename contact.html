@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | The African Dream Foundation</title>
+<meta name="description" content="Get in touch with The African Dream Foundation. Reach out about partnerships, donations, volunteering, or general inquiries.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact Us | The African Dream Foundation">
+<meta property="og:description" content="Get in touch with The African Dream Foundation. Reach out about partnerships, donations, volunteering, or general inquiries.">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/images/og-cover.jpg">
+<meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div id="site-header"></div>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow" style="color: var(--color-gold);">Contact</p>
+    <h1 style="color: var(--color-white);">We'd Love To Hear From You.</h1>
+  </div>
+</section>
+
+<!-- ============ CONTACT LAYOUT ============ -->
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p class="eyebrow">Reach Us Directly</p>
+        <h2>Get In Touch</h2>
+        <p class="contact-info-sub">Whether you're a donor, volunteer, media contact, or potential partner &mdash; we want to hear from you.</p>
+
+        <div class="contact-detail">
+          <h4>Office</h4>
+          <p>Accra, Ghana</p>
+        </div>
+        <div class="contact-detail">
+          <h4>Email</h4>
+          <p>info@africandreamfoundation.org</p>
+        </div>
+        <div class="contact-detail">
+          <h4>Phone</h4>
+          <p>+233 XX XXX XXXX</p>
+        </div>
+        <div class="contact-detail">
+          <h4>Office Hours</h4>
+          <p>Monday &ndash; Friday, 9:00 AM &ndash; 5:00 PM GMT</p>
+        </div>
+
+        <div class="social-links contact-socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form
+        id="contactForm"
+        class="card contact-form"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+      >
+        <div class="form-group">
+          <label for="contactName">Full Name</label>
+          <input type="text" id="contactName" name="name" required placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" name="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject">Subject</label>
+          <select id="contactSubject" name="subject" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option value="General Inquiry">General Inquiry</option>
+            <option value="Donation Question">Donation Question</option>
+            <option value="Volunteer Question">Volunteer Question</option>
+            <option value="Partnership / Corporate">Partnership / Corporate</option>
+            <option value="Media / Press">Media / Press</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" required placeholder="How can we help?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        <p id="contactFormStatus" class="form-status"></p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP PLACEHOLDER ============ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="map-placeholder">Map Embed &mdash; Accra, Ghana</div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact-form.js"></script>
+<script>
+  renderHeader('contact');
+  renderFooter();
+</script>
+</body>
+</html>
